@@ -40,3 +40,7 @@ Marks-wise solution to the question paper of the **Department of Information and
 
 - The answers follow standard textbook definitions (Gang of Four, Fowler's *Patterns of Enterprise Application Architecture*, Chidamber and Kemerer metrics, Sommerville's UI principles). If your course slides word things differently, prefer the wording of your slides in the exam.
 - The answers are model answers for study and checking; actual marking depends on the examiner.
+
+
+
+  ## Answer PDF Link: file:///C:/Users/NS%20LAPTOP/Downloads/ICT-3107_Solution_.pdf 
