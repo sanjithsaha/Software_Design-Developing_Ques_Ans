@@ -43,4 +43,4 @@ Marks-wise solution to the question paper of the **Department of Information and
 
 
 
-  ## Answer PDF Link: #file:///C:/Users/NS%20LAPTOP/Downloads/ICT-3107_Solution_.pdf
+  ## Answer PDF Link:  #https://github.com/sanjithsaha/Software_Design-Developing_Ques_Ans/blob/main/ICT-3107_Solution_.pdf
